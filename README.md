@@ -1,71 +1,54 @@
 <div align="center">
 
-# Hi there, I'm Rania Ben Alaya 👋
+# Hi, I'm Rania Ben Alaya 👋
 
-### 💻 Web Developer Freelancer 
-
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="60%" />
+**Full-Stack Developer · Software Engineering Student · IoT & Embedded Systems · AI Enthusiast**
 
 </div>
 
----
+## About me
 
-## 👩‍💻 About Me
+I'm a computer science student who builds web applications and explores computer vision and IoT. I like turning ideas into small, working projects and documenting them honestly, including their limitations.
 
-* 🌐 Freelance Web Developer passionate about building modern and responsive web applications.
-* 💡 Interested in Web Development, UI/UX Design, Databases, and Cybersecurity.
-* 🎨 Experienced with Figma, prototyping, and front-end design.
-* 🚀 Always learning new technologies and improving my skills.
+## Featured projects
 
----
+| Project | What it is | Built with | Links |
+|---|---|---|---|
+| **Driver Fatigue Detection** | Real-time drowsiness detection from a webcam using eye aspect ratio (EAR), mouth aspect ratio (MAR) and head tilt, with graded alerts | Python, OpenCV, MediaPipe, NumPy, SciPy | [Code](https://github.com/benalayarania/Driver-Fatigue-Detection-System) |
+| **Medi-Care** | Medical practice management demo: patients, appointments, records, billing, three roles; unit-tested logic | JavaScript, HTML, CSS, Node test runner | [Live](https://benalayarania.github.io/Medi-care/) · [Code](https://github.com/benalayarania/Medi-care) |
+| **Coffee Website** | Responsive, accessible café site with tabbed menu, carousel, lightbox and validated form | HTML, CSS, JavaScript | [Live](https://benalayarania.github.io/coffee-website/) · [Code](https://github.com/benalayarania/coffee-website) |
+| **Money-Track** | Income/expense tracker with category chart and dark mode, saved in the browser | JavaScript, HTML, CSS | [Live](https://benalayarania.github.io/Money-Track/) · [Code](https://github.com/benalayarania/Money-Track) |
+| **TASKFOLIO** | Study and work planner with priorities, filters and themes | JavaScript, Three.js | [Live](https://benalayarania.github.io/To-do-list/) · [Code](https://github.com/benalayarania/To-do-list) |
+| **THREADMARK** | Front-end clothing store demo with cart | JavaScript, Three.js | [Live](https://benalayarania.github.io/shop/) · [Code](https://github.com/benalayarania/shop) |
 
-## 🚀 Tech Stack
+My personal portfolio: [benalayarania.github.io/My-portfolio](https://benalayarania.github.io/My-portfolio/)
 
-### 💻 Languages
+## Skills
 
-![Python](https://img.shields.io/badge/Python-FFD43B?style=flat\&logo=python\&logoColor=darkgreen)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat\&logo=javascript\&logoColor=F7DF1E)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat\&logo=c%2B%2B\&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat\&logo=php\&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-07405E?style=flat\&logo=mysql\&logoColor=white)
+Grouped by how much evidence there is in my repositories, so nothing here is overstated.
 
-### 🌐 Front-End
+**Used in projects on this profile**
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat\&logo=css3\&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat\&logo=react\&logoColor=61DAFB)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=flat\&logo=bootstrap\&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=F7DF1E)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat&logo=threedotjs&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
-### 🛠 Tools & Platforms
+Also in my code: MediaPipe, NumPy, SciPy, GSAP, Tailwind CSS.
 
-![Git](https://img.shields.io/badge/Git-E44C30?style=flat\&logo=git\&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat\&logo=figma\&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-ffca28?style=flat\&logo=firebase\&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=flat\&logo=visual-studio-code\&logoColor=white)
+**Studied / learning** (no public project yet): C, C++, C#, Java, PHP, SQL/MySQL, TypeScript, React, Next.js, Node.js, Laravel, Flutter, .NET MAUI, Arduino, ESP32, Figma, Docker, Linux.
 
----
+## Currently
 
-## 📚 Currently Learning
+- Turning front-end demos into full-stack projects with a real backend and database
+- IoT and embedded systems (Arduino / ESP32)
+- Computer vision and applied machine learning
 
-* Advanced React
-* .NET MAUI
-* Cybersecurity Fundamentals
-* Backend Development
+## Connect
 
----
-
----
-
-## 📫 Connect With Me
-
-* 💼 Freelancer Web Developer
-* 🌍 Tunisia
-* ✉️ benalayarania28@gmail.com
-
----
-
-<div align="center">
-
-### ✨ “Code. Design. Create. Learn.” ✨
-
-</div>
+- GitHub: [@benalayarania](https://github.com/benalayarania)
+- Email: [raniaabenalaya@gmail.com](mailto:raniaabenalaya@gmail.com)
