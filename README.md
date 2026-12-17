@@ -14,12 +14,13 @@ I'm a computer science student who builds web applications and explores computer
 
 | Project | What it is | Built with | Links |
 |---|---|---|---|
+| **Cambridge Middle East website** | Bilingual (English / Arabic RTL) website for an education consultancy in Doha, built from a Figma design; 33 routes per language. Portfolio copy, not the official site | React, TypeScript, Vite, Tailwind CSS | [Live](https://benalayarania.github.io/cambridge-middle-east/) · [Code](https://github.com/benalayarania/cambridge-middle-east) |
 | **Driver Fatigue Detection** | Real-time drowsiness detection from a webcam using eye aspect ratio (EAR), mouth aspect ratio (MAR) and head tilt, with graded alerts | Python, OpenCV, MediaPipe, NumPy, SciPy | [Code](https://github.com/benalayarania/Driver-Fatigue-Detection-System) |
 | **Medi-Care** | Medical practice management demo: patients, appointments, records, billing, three roles; unit-tested logic | JavaScript, HTML, CSS, Node test runner | [Live](https://benalayarania.github.io/Medi-care/) · [Code](https://github.com/benalayarania/Medi-care) |
 | **Coffee Website** | Responsive, accessible café site with tabbed menu, carousel, lightbox and validated form | HTML, CSS, JavaScript | [Live](https://benalayarania.github.io/coffee-website/) · [Code](https://github.com/benalayarania/coffee-website) |
-| **Money-Track** | Income/expense tracker with category chart and dark mode, saved in the browser | JavaScript, HTML, CSS | [Live](https://benalayarania.github.io/Money-Track/) · [Code](https://github.com/benalayarania/Money-Track) |
-| **TASKFOLIO** | Study and work planner with priorities, filters and themes | JavaScript, Three.js | [Live](https://benalayarania.github.io/To-do-list/) · [Code](https://github.com/benalayarania/To-do-list) |
-| **THREADMARK** | Front-end clothing store demo with cart | JavaScript, Three.js | [Live](https://benalayarania.github.io/shop/) · [Code](https://github.com/benalayarania/shop) |
+| **Money-Track** | Income/expense tracker with category tiles, six-month analytics chart and dark mode, saved in the browser; unit-tested | JavaScript, HTML, CSS, Node test runner | [Live](https://benalayarania.github.io/Money-Track/) · [Code](https://github.com/benalayarania/Money-Track) |
+| **TASKFOLIO** | Study and work planner: priorities, filters, drag to reorder, light/dark scenery, saved in the browser; unit-tested | JavaScript, HTML, CSS, Node test runner | [Live](https://benalayarania.github.io/To-do-list/) · [Code](https://github.com/benalayarania/To-do-list) |
+| **THREADMARK** | Front-end clothing store demo with search, category filters and a saved bag; unit-tested cart logic | JavaScript, HTML, CSS, Node test runner | [Live](https://benalayarania.github.io/shop/) · [Code](https://github.com/benalayarania/shop) |
 
 My personal portfolio: [benalayarania.github.io/My-portfolio](https://benalayarania.github.io/My-portfolio/)
 
