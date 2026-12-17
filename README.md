@@ -2,7 +2,7 @@
 
 # Hi, I'm Rania Ben Alaya 👋
 
-**Full-Stack Developer · Software Engineering Student · IoT & Embedded Systems · AI Enthusiast**
+**Full-Stack Web Developer · Software Engineering Student · IoT & Embedded Systems · AI Enthusiast**
 
 </div>
 
