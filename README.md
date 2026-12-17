@@ -51,4 +51,4 @@ Also in my code: MediaPipe, NumPy, SciPy, GSAP, Tailwind CSS.
 ## Connect
 
 - GitHub: [@benalayarania](https://github.com/benalayarania)
-- Email: [raniaabenalaya@gmail.com](mailto:raniaabenalaya@gmail.com)
+- Email: [raniabenalaaya@gmail.com](mailto:raniabenalaaya@gmail.com)
