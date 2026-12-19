@@ -23,7 +23,7 @@ I'm a computer science student who builds web applications and explores computer
 | **TASKFOLIO** | Study and work planner: one-line quick add, board, calendar, progress, drag and drop by mouse, touch or keyboard; 36 tests, data stays in the browser | React, TypeScript, dnd-kit, Vite, Vitest | [Live](https://benalayarania.github.io/To-do-list/) · [Code](https://github.com/benalayarania/To-do-list) |
 | **THREADMARK** | Fashion store front-end demo: shareable filters, product pages, saved pieces, bag and a marked demo checkout; 24 tests, no backend | React, TypeScript, Vite, Vitest | [Live](https://benalayarania.github.io/shop/) · [Code](https://github.com/benalayarania/shop) |
 
-My personal portfolio: [benalayarania.github.io/My-portfolio](https://benalayarania.github.io/My-portfolio/)
+My personal portfolio: [benalayarania.github.io/My-portfolio](https://benalayarania.github.io/Portfolio-Minimal/#home)]
 
 ## Skills
 
