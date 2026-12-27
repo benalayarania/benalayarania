@@ -17,6 +17,8 @@ I'm a computer science student who builds web applications and explores computer
 | **Cambridge Middle East website** | Bilingual (English / Arabic RTL) website for an education consultancy in Doha, built from a Figma design; 33 routes per language, plus a chat assistant that answers from the site's own content in English, French and Arabic. Portfolio copy, not the official site | React, TypeScript, Vite, Tailwind CSS, Node.js | [Live](https://benalayarania.github.io/cambridge-middle-east/) · [Code](https://github.com/benalayarania/cambridge-middle-east) |
 | **LIV Coffee Shop** | Trilingual (FR / EN / AR) website for a speciality café in Paris: menu, story, gallery, visit page, animated hero. Pages copy is a static build | Next.js, React, TypeScript, Tailwind CSS, GSAP | [Live](https://benalayarania.github.io/liv-coffee-shop/en/) · [Code](https://github.com/benalayarania/liv-coffee-shop) |
 | **Driver Fatigue Detection** | Desktop app that detects long eye closures, yawning and head drops from a webcam, with personal calibration and four alert levels; 64 tests. Not a safety device | Python, MediaPipe, OpenCV, NumPy, Qt (PySide6), pytest | [Code](https://github.com/benalayarania/Driver-Fatigue-Detection-System) |
+| **Face Mask Detection** | YOLOv8 model that finds faces with a mask, without one or with one worn incorrectly; 136 of 150 faces labelled correctly on unseen photos. Runs in the browser on a photo or webcam, plus an OpenCV desktop app | Python, YOLOv8, PyTorch, OpenCV, ONNX Runtime Web, D3.js | [Live](https://benalayarania.github.io/Face-mask-detection/) · [Code](https://github.com/benalayarania/Face-mask-detection) |
+| **Credit Card Fraud Detection** | Fraud model on 284,807 real card transactions (0.17% fraud), tested on later unseen transactions: ROC-AUC 0.98, with an interactive dashboard | Python, logistic regression, D3.js | [Live](https://benalayarania.github.io/credit-card-fraud-detection/) · [Code](https://github.com/benalayarania/credit-card-fraud-detection) |
 | **Medi-Care** | Clinic management demo in French: week calendar with overlap checks, patient files, records, invoices, three roles; 40 tests, fictitious data | React, TypeScript, Vite, Vitest | [Live](https://benalayarania.github.io/Medi-care/) · [Code](https://github.com/benalayarania/Medi-care) |
 | **Coffee Website** | Responsive, accessible café site with tabbed menu, carousel, lightbox and validated form | HTML, CSS, JavaScript | [Live](https://benalayarania.github.io/coffee-website/) · [Code](https://github.com/benalayarania/coffee-website) |
 | **Money-Track** | Personal finance tracker: budgets, monthly and yearly statistics, custom categories, import and export, dark mode; 59 tests, data stays in the browser | React, TypeScript, Vite, Vitest | [Live](https://benalayarania.github.io/Money-Track/) · [Code](https://github.com/benalayarania/Money-Track) |
@@ -43,7 +45,7 @@ Grouped by how much evidence there is in my repositories, so nothing here is ove
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
-Also in my code: MediaPipe, NumPy, Qt (PySide6), Node.js, GSAP, Tailwind CSS, Vitest, pytest.
+Also in my code: YOLOv8, PyTorch, D3.js, MediaPipe, NumPy, Qt (PySide6), Node.js, GSAP, Tailwind CSS, Vitest, pytest.
 
 **Studied / learning** (no public project yet): C, C++, C#, Java, PHP, SQL/MySQL, Laravel, Flutter, .NET MAUI, Arduino, ESP32, Figma, Docker, Linux.
 
