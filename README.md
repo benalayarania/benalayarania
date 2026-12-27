@@ -25,6 +25,7 @@ I'm a computer science student who builds web applications and explores computer
 | **Money-Track** | Personal finance tracker: budgets, monthly and yearly statistics, custom categories, import and export, dark mode; 59 tests, data stays in the browser | React, TypeScript, Vite, Vitest | [Live](https://benalayarania.github.io/Money-Track/) · [Code](https://github.com/benalayarania/Money-Track) |
 | **TASKFOLIO** | Study and work planner: one-line quick add, board, calendar, progress, drag and drop by mouse, touch or keyboard; 36 tests, data stays in the browser | React, TypeScript, dnd-kit, Vite, Vitest | [Live](https://benalayarania.github.io/To-do-list/) · [Code](https://github.com/benalayarania/To-do-list) |
 | **THREADMARK** | Fashion store front-end demo: shareable filters, product pages, saved pieces, bag and a marked demo checkout; 24 tests, no backend | React, TypeScript, Vite, Vitest | [Live](https://benalayarania.github.io/shop/) · [Code](https://github.com/benalayarania/shop) |
+| **Basalte redesign (unofficial concept)** | Personal redesign exercise for a smart-home brand’s website, in French: 3D hero, product viewer, animated transitions. Not affiliated with Basalte | Next.js, React, TypeScript, Tailwind CSS, GSAP, Three.js | [Live](https://benalayarania.github.io/basalte-redesign-concept/) |
 
 My personal portfolio: [benalayarania.github.io/My-portfolio](https://benalayarania.github.io/Portfolio-Minimal/#home)]
 
